@@ -24,7 +24,7 @@ def summarize_scores(scores):
     }
 
 
-study_scores = [60, 75, 80, 90]
+study_scores = [30, 40, 50, 60]
 summary = summarize_scores(study_scores)
 
 print(summary)

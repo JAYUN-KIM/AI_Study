@@ -27,7 +27,7 @@ AI 엔지니어 / AI 시스템 엔지니어를 목표로 장기 학습 기록과
 
 | 날짜 | 주제 | 결과물 |
 | --- | --- | --- |
-| 2026-05-18 | Python 함수와 리스트 복습, 공부 기록 시스템 구축 | `logs/2026-05-18.md`, `exercises/day01_functions_lists.py` |
+| 2026-05-18 | Python 함수, 리스트, 매개변수 개념 복습 / 공부 기록 시스템 구축 | `logs/2026-05-18.md`, `exercises/day01_functions_lists.py` |
 
 ## 폴더 구조
 
